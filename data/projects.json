@@ -3,7 +3,7 @@
     "id": 15,
     "title": "CruxPack",
     "tagline": "Upload a lecture deck or PDF, get a full study pack back",
-    "description": "Upload a lecture PDF and get back a full study pack: atomic flashcards, structured notes with source-page citations, practice problems with worked answers, and a printable two-side cheat sheet. It keeps the real diagrams from your slides instead of describing them, and exports the whole pack to Anki, Quizlet, PDF, Word, LaTeX or NotebookLM.",
+    "description": "A study platform I founded and run. Upload a lecture PDF and get back a full study pack: atomic flashcards, structured notes with source-page citations, practice problems with worked answers, and a printable two-side cheat sheet. It keeps the real diagrams from your slides instead of describing them, and exports the whole pack to Anki, Quizlet, PDF, Word, LaTeX or NotebookLM.",
     "tech": [
       "Next.js",
       "Fly.io",
@@ -20,7 +20,7 @@
       "Cornell or plain notes, practice problems with worked answers, printable cheat sheet",
       "Flip-and-grade flashcards, a timed exam mode, and answers drawn from your own pack",
       "Handles diagrams, equations and chemical structures, not just text",
-      "Self-hosted on Fly.io with Stripe billing"
+      "Founded and run solo: Stripe billing, legal pages, support and moderation, on Fly.io"
     ],
     "demoUrl": "https://cruxpack.io",
     "demoLabel": "CruxPack",

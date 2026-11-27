@@ -69,8 +69,8 @@ export const BOARD = [
     detail: {
       kicker: 'The flop · Q♠',
       title: 'CruxPack',
-      what: 'A study tool, live at cruxpack.io. Upload a lecture PDF and it builds source-cited notes, flashcards, practice problems and a chat that answers from your own slides.',
-      how: 'A Next.js app with SQLite on Fly.io. A pipeline of Gemini calls plans the topics, writes each part in parallel and audits the draft against the source; a second model re-solves every practice problem before the pack is shown. Stripe runs the paid plan.',
+      what: 'A study tool I founded and run, live at cruxpack.io. Upload a lecture PDF and it builds source-cited notes, flashcards, practice problems and a chat that answers from your own slides.',
+      how: 'A Next.js app with SQLite on Fly.io. A pipeline of Gemini calls plans the topics, writes each part in parallel and audits the draft against the source; worked examples are re-derived from their own premises, and chemical structures come from PubChem rather than the model. Billing is built to survive retries and crashes: duplicate Stripe webhooks are ignored, credits are reserved atomically and stuck builds are refunded. I run it alone: billing, legal pages, support and moderation.',
       // Real captures of a pack made with CruxPack and shared on cruxpack.io (Cardiac Physiology, 138 cards): six
       // cards' question and answer faces as the share page shows them, and the textbook page the first one cites
       // (OpenStax, CC BY 4.0), as its "Verify against source" preview shows it. Played here as it plays there.

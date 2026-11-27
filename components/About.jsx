@@ -107,7 +107,7 @@ export default function About() {
           <Reveal delay={0.1} className={`${card} flex flex-col justify-center`}>
             <p className="eyebrow mb-3">building now</p>
             <p className="text-fg text-sm leading-relaxed">
-              <span className="text-accent">CruxPack</span> and{' '}
+              <span className="text-accent">CruxPack</span>, which I founded and run, and{' '}
               <span className="text-accent">GitTimeline</span>.
             </p>
           </Reveal>
