@@ -19,8 +19,8 @@
       "Exports to Anki, Quizlet, PDF, Word, LaTeX and NotebookLM",
       "Cornell or plain notes, practice problems with worked answers, printable cheat sheet",
       "Flip-and-grade flashcards, a timed exam mode, and answers drawn from your own pack",
-      "Handles diagrams, equations and chemical structures, not just text",
-      "Founded and run solo: Stripe billing, legal pages, support and moderation, on Fly.io"
+      "Chemical structures come from a database lookup after 20% of AI-drawn molecules turned out wrong",
+      "A second model re-solves every practice problem, catching errors the AI's own review missed with zero false alarms"
     ],
     "demoUrl": "https://cruxpack.io",
     "demoLabel": "CruxPack",
@@ -31,12 +31,12 @@
     "featured": true,
     "metrics": [
       {
-        "value": "98.7%",
-        "label": "claim accuracy"
+        "value": "~4 → ~1 min",
+        "label": "diagram extraction"
       },
       {
-        "value": "770",
-        "label": "claims audited"
+        "value": "8.8 → 1.5 s",
+        "label": "worst server stall"
       },
       {
         "value": "20.5→3.9 MB",
@@ -73,8 +73,8 @@
     ],
     "impact": [
       "Working paper on SSRN: Kalshi priced the winner at 0.97 a median 108 minutes before the AP called the race",
-      "Real-time feeds from three venues, with risk caps, live monitoring and a kill switch",
-      "Optimized by Monte Carlo simulation for the probability of finishing first, not expected profit",
+      "Real-time feeds from three venues with zero rate-limit lockouts in 5,309 API calls",
+      "A Monte Carlo simulator chose strategy by the chance of finishing first, not expected profit; it ruled out trading before election night",
       "Measured play-money price compression against Kalshi by logistic regression (slope 0.71-0.87) and derived a 3.9% ceiling on finishing first from 10x behind without an edge",
       "Fixed all 14 defects an independent AI reviewer found, then verified with live orders on the Cup's exchange"
     ],
@@ -151,14 +151,14 @@
         "label": "p95 frame time"
       },
       {
-        "value": "1.48M",
-        "label": "Linux commits replayed"
+        "value": "5M+",
+        "label": "commits on the shelf"
       }
     ],
     "impact": [
-      "Reads Linux's 1.48M commits in 14 seconds instead of roughly 14,800 REST requests",
+      "Precompiling histories in CI cut Linux's download from 153 MB to under 1 MB",
       "Cut p95 frame time from 50ms to 33ms by replacing one Canvas filter call with a hand-built mip-chain bloom",
-      "Twelve big histories ship pre-built, so they open with no GitHub requests and no rate limit",
+      "Eliminated three slow compiler loops: one step went from 28 minutes to 10 seconds (160x), so Linux could compile at all",
       "Cross-browser suite runs on Chromium, Firefox and WebKit in CI"
     ],
     "demoUrl": "https://thuynh-91.github.io/gittimeline/",
