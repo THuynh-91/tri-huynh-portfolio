@@ -20,7 +20,7 @@
       "Cornell or plain notes, practice problems with worked answers, printable cheat sheet",
       "Flip-and-grade flashcards, a timed exam mode, and answers drawn from your own pack",
       "Chemical structures come from a database lookup after 20% of AI-drawn molecules turned out wrong",
-      "A second model re-solves every practice problem, catching errors the AI's own review missed with zero false alarms"
+      "An independent re-solve pass checks every practice problem, catching errors the AI's own review missed, with zero false alarms on a hand-checked set"
     ],
     "demoUrl": "https://cruxpack.io",
     "demoLabel": "CruxPack",
@@ -74,7 +74,7 @@
     "impact": [
       "Working paper on SSRN: Kalshi priced the winner at 0.97 a median 108 minutes before the AP called the race",
       "Real-time feeds from three venues with zero rate-limit lockouts in 5,309 API calls",
-      "A Monte Carlo simulator chose strategy by the chance of finishing first, not expected profit; it ruled out trading before election night",
+      "A Monte Carlo simulator chose strategy by the chance of finishing first, not expected profit; it showed pre-night bets tied up cash the night needed",
       "Measured play-money price compression against Kalshi by logistic regression (slope 0.71-0.87) and derived a 3.9% ceiling on finishing first from 10x behind without an edge",
       "Fixed all 14 defects an independent AI reviewer found, then verified with live orders on the Cup's exchange"
     ],
@@ -156,7 +156,7 @@
       }
     ],
     "impact": [
-      "Precompiling histories in CI cut Linux's download from 153 MB to under 1 MB",
+      "Loading the precompiled history in 30-second windows cut Linux's first download from 153 MB to under 1 MB",
       "Cut p95 frame time from 50ms to 33ms by replacing one Canvas filter call with a hand-built mip-chain bloom",
       "Eliminated three slow compiler loops: one step went from 28 minutes to 10 seconds (160x), so Linux could compile at all",
       "Cross-browser suite runs on Chromium, Firefox and WebKit in CI"
