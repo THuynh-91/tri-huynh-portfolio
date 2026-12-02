@@ -20,7 +20,7 @@
       "Cornell or plain notes, practice problems with worked answers, printable cheat sheet",
       "Flip-and-grade flashcards, a timed exam mode, and answers drawn from your own pack",
       "Chemical structures come from a database lookup after 20% of AI-drawn molecules turned out wrong",
-      "An independent re-solve pass checks every practice problem, catching errors the AI's own review missed, with zero false alarms on a hand-checked set"
+      "An independent re-solve pass checks every practice problem, catching errors the AI's own review missed, with zero false alarms on a 14-problem answer key"
     ],
     "demoUrl": "https://cruxpack.io",
     "demoLabel": "CruxPack",

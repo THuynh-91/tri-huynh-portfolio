@@ -5,7 +5,7 @@
     "company": "Biogen",
     "location": "Cambridge, MA",
     "period": "Jan 2026 - Jun 2026",
-    "summary": "Spent six months building production AI agents and internal tools inside a Fortune-500 biotech.",
+    "summary": "Spent six months building AI agents and internal tools inside a Fortune-500 biotech.",
     "achievements": [
       "Shipped an always-on AI agent that lives in Microsoft Teams, wiring the Claude SDK to Azure and Databricks so colleagues could chat with company data and trigger real workflows",
       "Rebuilt how the org evaluates and onboards new AI ideas, turning a scattered process into one governed intake path used across business units",

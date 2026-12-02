@@ -51,9 +51,9 @@ export const HOLE = [
     detail: {
       kicker: 'Hole card · K♠ · AI Engineer Co-op',
       title: 'Biogen · AI Engineer Co-op',
-      what: "January to June 2026 in Cambridge, MA. I built the core of Biogen's production AI agent, which business teams use from Microsoft Teams to run workflows on request, and I built and owned the intake system teams across the company use to request AI work.",
+      what: "January to June 2026 in Cambridge, MA. I built the core of Biogen's AI agent for running workflows from Microsoft Teams on request, and I built and owned the intake system teams across the company use to request AI work.",
       how: 'Python and the Claude SDK, with tools connected over MCP, on Azure with a Databricks sandbox and LangSmith tracing. The intake runs on SharePoint, Power BI and Smartsheet.',
-      brief: "I built the core of Biogen's production AI agent (Python, Claude SDK, MCP on Azure), which business teams use from Microsoft Teams to run workflows on request. I also built and owned the intake system teams across the company use to request AI work, with its data pipeline and Power BI dashboard.",
+      brief: "I built the core of Biogen's AI agent (Python, Claude SDK, MCP on Azure) for running workflows from Microsoft Teams on request. I also built and owned the intake system teams across the company use to request AI work, with its data pipeline and Power BI dashboard.",
       stack: ['Python', 'Claude SDK', 'MCP', 'Azure', 'Databricks', 'LangSmith', 'Power BI'],
       links: [],
     },

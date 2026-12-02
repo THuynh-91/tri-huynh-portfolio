@@ -60,7 +60,7 @@ export default function Hero() {
               transition={{ duration: 0.6, ease, delay: 0.25 }}
             >
               CS student at Northeastern's Khoury College concentrating in AI.
-              I most recently built production AI agents at Biogen with the Claude
+              I most recently built AI agents at Biogen with the Claude
               SDK, Azure, and Databricks, and I turn messy data into things people
               actually use.
             </motion.p>
